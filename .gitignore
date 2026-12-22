@@ -1,0 +1,31 @@
+# Binario compilado de C++
+simulador
+simulador.exe
+*.out
+*.exe
+
+# Objetos y dependencias de compilación
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dylib
+
+# Carpetas temporales / build
+build/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
